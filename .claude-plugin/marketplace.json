@@ -1,0 +1,12 @@
+{
+  "name": "vehicle-develop-toolkit",
+  "description": "Skills for robot and vehicle development",
+  "owner": { "name": "Shih28" },
+  "plugins": [
+    {
+      "name": "vehicle-development",
+      "source": "./",
+      "description": "Skills for developing robots, drones, spacecraft and other vehicles, from the first model to the real machine"
+    }
+  ]
+}

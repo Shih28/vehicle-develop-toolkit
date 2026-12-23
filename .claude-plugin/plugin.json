@@ -1,0 +1,9 @@
+{
+  "name": "vehicle-development",
+  "displayName": "Vehicle Development",
+  "description": "Skills for developing robots, drones, spacecraft and other vehicles, from the first model to the real machine",
+  "author": { "name": "Shih28" },
+  "license": "MIT",
+  "repository": "https://github.com/Shih28/vehicle-develop-toolkit",
+  "keywords": ["robotics", "simulation", "mil", "sil", "hil", "validation"]
+}
