@@ -17,7 +17,7 @@ Find the row that fits the task and follow that section. Most tasks need one or 
 | Test faults and unusual conditions | 6 |
 | Say that something works, or is better | 7 |
 
-Labels: **[S1]** is a source in [references/sources.md](references/sources.md). **[Principle]** is a rule set by the owner of this repository, so follow it as written. **[Guess]** is reasoning without a source, so question it.
+Labels: **[S1]** is a source in [references/sources.md](references/sources.md). **[Principle]** is a rule set by the owner of this repository, so follow it as written. **[Agreed]** was proposed by an AI and accepted by the owner. **[Guess]** is reasoning without a source, so question it.
 
 Open these only when needed:
 - [references/glossary.md](references/glossary.md): what a term means, and terms that people mix up.
@@ -47,7 +47,7 @@ Then keep asking two different questions [S3]:
 3. Develop and measure in the closest one you can run. If none was ever compared with the target, you don't know which is closest, so get a few recordings from the target first and compare. If the target can't be reached yet, say so beside every result.
 4. Outside the conditions that were compared, put a warning on the result. NASA requires this [S1, items 24 and 26].
 
-**When only a quick simulator is practical,** such as for training or screening many ideas, all of these must hold **[Guess, not yet agreed with the owner]**:
+**When only a quick simulator is practical,** such as for training or screening many ideas, all of these must hold **[Agreed]**:
 - There is a stated reason, such as the number of runs.
 - Its gap to the rigorous environment is measured for this kind of result.
 - Its results are called predictions until the rigorous environment confirms them.
